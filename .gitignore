@@ -220,3 +220,13 @@ __marimo__/
 # Data files
 *.zst
 *.csv
+
+data/
+
+# Local exports, drafts & Windows metadata
+*.html
+*.pdf
+*:Zone.Identifier
+eda (*).ipynb
+eda(*).ipynb
+eda_*.ipynb

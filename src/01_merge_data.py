@@ -13,11 +13,11 @@ def merge_reddit_files(file_pattern, output_path, label):
     df_list = [pd.read_csv(f, low_memory=False) for f in files]
     merged_df = pd.concat(df_list, ignore_index=True)
 
-    # Нормалізація назв сабреддітів до нижнього регістру
+    # Normalizing subreddit names to lowercase
     if 'subreddit' in merged_df.columns:
         merged_df['subreddit'] = merged_df['subreddit'].astype(str).str.lower().str.strip()
         
-    # Очищення від дублікатів
+    # Removing duplicates
     if 'id' in merged_df.columns:
         initial_rows = len(merged_df)
         merged_df = merged_df.drop_duplicates(subset=['id'])

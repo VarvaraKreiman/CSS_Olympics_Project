@@ -230,3 +230,4 @@ data/
 eda (*).ipynb
 eda(*).ipynb
 eda_*.ipynb
+!validation/*.csv

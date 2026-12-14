@@ -42,7 +42,7 @@ CSS_Olympics_Project/
       02_dataset_overview.py              # Summary metrics, subreddit breakdown, DataFrame preview
       03_evaluate_validation.py           # Manual validation metrics (Q12 precision; Q17 accuracy, F1, confusion matrix)
    notebooks/
-      eda_figures.ipynb                   # Unified, self-contained EDA notebook (Q1–Q19, 22 Plotly figures)
+      eda-figures.ipynb                   # Unified, self-contained EDA notebook (Q1–Q19, 22 Plotly figures)
       eda.ipynb                           # Unified analysis, self-contained EDA notebook (Q1–Q19, 22 Plotly figures)
    validation/
       validation_sample_q12_labeled.csv   # Manually labeled Q12 sport-mention audit sample (n=180)
@@ -128,3 +128,16 @@ python3 src/03_evaluate_validation.py
 - Q12 (Sport Mention Regexes, 𝑛 = 180): Overall Precision = 98.89% (178/180).
 - Q17 (4-Class Newcomer Lifecycle Regexes, 𝑛 = 200): Overall Accuracy = 71.50% (143/200), Macro-F1 = 0.7194.
 - Security & Reproducibility: This repository contains no API keys, tokens, passwords, or private credentials. All random sampling steps use fixed random_state=42.
+
+# Key Visual Results
+![Figure 5: impact of the Olympics on average daily activity](image.png)
+Picture1: Figure 5: Average daily comment volume across Baseline (Apr–Jun), Peak (Jul–Aug), and Retention (Sep–Nov) periods.
+
+![Figure 13: activity hype. Syncronysed communities](image-2.png)
+Picture 2: Figure 13: Proprietary sport ecosystem activity vs. r/olympics mention resonance sorted by 7-day MA Pearson correlation (𝑅).
+
+![Figure 18: how media in posts affect engagement](image-3.png)
+Picture 3: Figure 18: Engagement by submission media format and stratification of post length resolving Simpson's Paradox.
+
+![Figure 19: real-world interest and adoption](image-4.png)
+Picture 4: Figure 19: Global newcomer sport-adoption funnel and per-sport breakdown (excluding November starters from the 30-day retention denominator).

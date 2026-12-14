@@ -130,14 +130,14 @@ python3 src/03_evaluate_validation.py
 - Security & Reproducibility: This repository contains no API keys, tokens, passwords, or private credentials. All random sampling steps use fixed random_state=42.
 
 # Key Visual Results
-![Figure 5: impact of the Olympics on average daily activity](image.png)
+![Figure 5: impact of the Olympics on average daily activity](figures/5_impact_average_daily.png)
 Picture1: Figure 5: Average daily comment volume across Baseline (Apr–Jun), Peak (Jul–Aug), and Retention (Sep–Nov) periods.
 
-![Figure 13: activity hype. Syncronysed communities](image-2.png)
+![Figure 13: activity hype. Syncronysed communities](figures/13_activity_hype.png)
 Picture 2: Figure 13: Proprietary sport ecosystem activity vs. r/olympics mention resonance sorted by 7-day MA Pearson correlation (𝑅).
 
-![Figure 18: how media in posts affect engagement](image-3.png)
+![Figure 18: how media in posts affect engagement](figures/18_post_engagement.png)
 Picture 3: Figure 18: Engagement by submission media format and stratification of post length resolving Simpson's Paradox.
 
-![Figure 19: real-world interest and adoption](image-4.png)
+![Figure 19: real-world interest and adoption](figures/19_real-world_adoption.png)
 Picture 4: Figure 19: Global newcomer sport-adoption funnel and per-sport breakdown (excluding November starters from the 30-day retention denominator).
